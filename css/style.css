@@ -1,0 +1,1029 @@
+@charset "utf-8";
+a img:hover{opacity:0.85;}
+a:link{text-decoration: none;color:#fff;}
+a:visited{text-decoration: none;color:#fff;}
+a:hover{text-decoration: underline;color: #e1a8f7;}
+a:active {text-decoration: underline;color:#e1a8f7;}
+
+/*header*/
+header{
+    width: 1200px;
+    background-color: black;
+    display: flex;
+    margin: 0 0 0 100px;
+}
+
+.d00{
+    padding: 0 0 0 17px;
+}
+.d01{
+    display: flex;
+    margin-top: 15px;
+}
+
+.d02{
+    display: flex;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 100;
+    letter-spacing: -0.07em;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.d03{
+    padding: 0 150px 0 350px;
+
+}
+.d04{
+    margin: 0 10px 0 45px;
+}
+.d05{
+    padding: 0 0 0 30px;
+}
+.d06{
+    padding: 0 0 0 30px;
+}
+.d07{
+    padding: 5px 30px 0 30px;
+}
+.d08{
+    padding:0 30px 0 451px;
+}
+.d09{
+    padding: 0 30px 0 30px;
+}
+.d10{
+    padding: 0 30px 0 30px;
+}
+.d11{
+    padding: 0 30px 0 30px;
+}
+/*header*/
+
+/*mv*/
+main{
+    width: 1200px;
+    background-color: black;
+    margin: 0 0 0 100px;
+}
+
+
+.d13{
+    margin: 170px 0 0 30px;
+    padding: 0 0 80px 40px;
+    color: #fff;
+    font-size: 45px;
+    font-weight: 100;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.d14{
+    padding: 0 550px 200px 550px;
+}
+/* mv end*/
+
+/*topics news*/
+article{
+    width: 1200px;
+    background-color: black;
+    margin: 0 100px 0 100px;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+.d17{
+    color: #fff;
+    font-size: 48px;
+    font-weight: 100;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+
+.d19{
+    margin: 0 0 150px 50px;
+}
+section{
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 100;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+nav ul{
+    display:flex;
+    flex-direction:column;
+    list-style-type:none;
+}
+nav li{
+    padding: 0 20px 10px 20px;
+}
+.d20{
+    margin: 70px 0 0 500px;
+    padding-bottom: 200px;
+}
+/*topics news end*/
+/*access*/
+.d21{
+    width: 1200px;
+    background-color: black;
+    margin: 0 100px 0 100px;
+    padding: 0 0 30px 47px;
+}
+.d22{
+    display: flex;
+    width: 1200px;
+    background-color: black;
+    margin: 0 100px 0 100px;
+    padding-bottom: 100px;
+}
+.d23{
+    width: 1200px;
+    background-color: black;
+    margin: 0 100px 0 100px;
+}
+.d24{
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    margin: 0 0 0 105px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 100;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.d25{
+    margin: 50px 0 0 250px;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 100;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.d26{
+    margin: 0 150px 0 0;
+}
+.ttp{
+    width: 1200px;
+    background-color: #000;
+    margin: 0 100px 0 100px;
+    padding: 0 0 50px 1100px;
+}
+/*access end*/
+/*footer*/
+footer{
+    margin: 0 0 0 100px;
+    width: 1200px;
+    background-color: #6201a4;
+    background-image: url(../img/f_deco1200300.png);
+    background-repeat: no-repeat;
+}
+
+/*.fd{
+    position: relative;
+    background: url(../img/f_deco1200300.png);
+}*/
+.d27{
+    display: flex;
+}
+.d28{
+    
+    padding: 72px 0 107px 162px;
+}
+.d29{
+    width: 500px;
+    padding: 260px 50px 0px 90px;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 100;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.fl{
+    width: 400px;
+    margin: 50px 100px 0 50px;
+}
+.d30{
+    padding: 0 50px 0 50px;
+    display:flex;
+    justify-content: space-between;
+}
+.d31{
+    padding: 10px 50px 0 0;
+    display:flex;
+    justify-content: flex-end;
+    flex-direction:column;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 100;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.d32{
+    display:flex;
+    justify-content: flex-end;
+}
+.d33{
+    display:flex;
+    justify-content: flex-end;
+}
+.d34{
+    display:flex;
+    justify-content: flex-end;
+}
+/*footer end*/
+.credit{
+    width: 1200px;
+    background-color: black;
+    margin: 0 100px 0 100px;
+    padding: 150px 0 100px 0;
+}
+/*access*/
+.df{
+    background-color: black;
+    width: 1200px;
+    display: flex;
+    margin: 0 100px 0 100px;
+}
+.d35{
+    width: 600px;
+    margin: 0 0 0 50px;
+}
+.d38{
+    position: relative;
+}
+.d36{
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    width: 380px;
+    padding: 10px 0 50px 0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 100;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.d36 p{
+    padding: 5px 0 5px 0;
+}
+.d36 img{
+    margin: 30px 0 0px 0;
+}
+.d37 {
+    margin: 0 0 0 300px;
+}
+/*.d37{
+    border: #fff 1px solid;
+    width: 237px;
+    height: 237px;
+    background-image: url(../img/10_decoright237237.png);
+    background-repeat: no-repeat;
+    background-position: top right;
+}*/
+
+.d41{
+    position: absolute;
+    top: -50%;
+    left: 20%;
+    padding: 10px 0 10px 0;
+    width: 463px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 100;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+
+.d42{
+    width: 599px;
+    padding: 0 0 80px 300px;
+}
+
+.d43{
+    position:relative;
+    margin: 250px 0 0 0; 
+}
+/*access end*/
+/*pp*/
+.pp{
+    width: 1200px;
+    margin: 0 100px 0 100px;
+    padding: 0 50px 80px 50px;
+    background-color: black;
+    color: #fff;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.pp h2{
+    font-size: 24px;
+    margin-top: 50px;
+}
+/*pp end*/
+/*fqa*/
+.fqa{
+    width: 1200px;
+    margin: 0 100px 0 100px;
+    padding: 0 0px 70px 0px;
+    background-color: black;
+    color: #fff;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.fqa ul{
+    font-size: 24px;
+}
+.d44{
+    margin: 0 0 0 150px;
+}
+.d45{
+    width: 1200px;
+    margin: 0 100px 0 100px;
+    padding: 0 50px 80px 50px;
+    background-color: black;
+    color: #fff;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+
+.d45 h2{
+    font-size: 24px;
+    padding: 0 0 15px 50px;
+}
+.d45 li{
+    font-size: 20px;
+    padding: 0 0 10px 20px;
+    list-style-type: none;
+}
+.d45 p{
+    font-size: 16px;
+    padding: 0 0 30px 30px;
+}
+.size li{
+    font-size: 16px;
+}
+.d46{
+    padding-top: 30px;
+}
+.d46 li{
+    padding: 0 0 15px 30px;
+}
+/*fqa end*/
+/*contact*/
+.contact{
+    padding: 0 0 0px 400px;
+    width: 1200px;
+    margin: 0 100px 0 100px;
+    background-color: black;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.d47{
+    display: flex;
+    padding: 0px 0 30px 50px;
+}
+.d48{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content: space-between;
+    height: 150px;
+}
+.d49{
+    padding: 0 0 0 25px;
+    width: 180px;
+    height: 150px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content: space-between;
+
+}
+.wb{
+    width: 180px;
+    height: 30px;
+    background-color: #fff;
+}
+.d50{
+    margin: 10px 0 0 0;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.inf{
+    margin: 10px 0 10px 30px;
+}
+.d50 ul{
+    list-style-type: none;
+    margin: 30px 0 0 40px;
+}
+.lwb{
+    margin: 40px 0px 0 25px;
+    width: 350px;
+    height: 100px;
+    background-color: #fff;
+}
+.snd{
+    margin: 30px 0 50px 150px;
+    padding: 3px 0 0 20px;
+    width: 100px;
+    height: 35px;
+    background-color: #a324ed;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+/*contact end*/
+/*rings*/
+.ringbase{
+    width: 1200px;
+    height: 1150px;
+    margin: 0 100px 0 100px;
+    background-color: black;
+    background-image: url(../img/2_deco12041080.png);
+    background-repeat: no-repeat;
+    position: relative;
+}
+.rings{
+    display: flex;
+    color: #fff;
+    font-size: 24px;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.link{
+    position: absolute;
+    top: 650px;
+    left: 300px;
+    display: block;
+    width: 360px;
+    height: 279px;
+    background-image: url(../img/2_american360279.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.ringa1tx{
+    position: absolute;
+    top: 950px;
+    left: 362px;
+}
+.ringa2{
+    position: absolute;
+    top: 650px;
+    left: 750px;
+    width: 360px;
+    height: 279px;
+    background-image: url(../img/2_azul360280.png);
+}
+.ringa2tx{
+    position: absolute;
+    top: 950px;
+    left: 859px;
+}
+.ringb1{
+    position: absolute;
+    top: 1100px;
+    left: 300px;
+    width: 360px;
+    height: 279px;
+    background-image: url(../img/2_bird360280.png);
+}
+.ringb1 p{
+    position: absolute;
+    top: 300px;
+    left: 82px;
+}
+.ringb2{
+    position: absolute;
+    top: 1100px;
+    left: 750px;
+    width: 360px;
+    height: 279px;
+    background-image: url(../img/2_wa360280.png);
+    background-repeat: no-repeat;
+}
+.ringb2 p{
+    position: absolute;
+    top: 300px;
+    left: 147px;
+}
+/*rings end*/
+/*item*/
+.item{
+    position: relative;
+    width: 1200px;
+    display: flex;
+    background-color: black;
+    margin: 0 100px 0 100px;
+    padding: 100px 0 100px 20px;
+    color: #fff;
+}
+.item img{
+    padding: 0 0 0 0;
+}
+.item h3{
+    font-size: 24px;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.itemdt{
+    position: absolute;
+    top: 250px;
+    left: 675px;
+    display: flex;
+}
+.itemdt ul{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    list-style-type: none;
+    color: #fff;
+    font-size: 18px;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.itemtx{
+    width: 660px;
+    position: absolute;
+    top: 480px;
+    left: 635px;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.itemtx h4{
+    font-size: 20px;
+    margin: 0 0 10px 0;
+}
+.itemtx p{
+    padding: px 0 30px 0;
+    font-size: 16px;
+}
+/*item end*/
+/*concept*/
+.cp{
+    width: 1200px;
+    background-color: black;
+    margin: 0 100px 0 100px;
+    padding: 150px 0 80px 0;
+}
+.cpdc{
+    width: 1200px;
+    height: 1555px;
+    position: relative;
+    left: 72px;
+    background-image: url(../img/4_deco.10401505png.png);
+    background-repeat: no-repeat;
+}
+
+.cptt h2{
+    position: absolute;
+    top: 433px;
+    left: 511px;
+    text-shadow: 0px 0px 15px #000;
+    color: #fff;
+    font-size: 30px;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.ttb{
+    width: 240px;
+    height: 188px;
+    position: absolute;
+    top: 360px;
+    left: 572px;
+    background-image: url(../img/4_back240188.png);
+    background-repeat: no-repeat;
+}
+.cptx{
+    position: absolute;
+    top: 500px;
+    left: 250px;
+    height: 1000px;
+    line-height: 190%;
+    color: #fff;
+    font-size: 18px;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.cptx1 {
+    padding: 120px 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cptx2{
+    padding: 0 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cptx3{
+    padding: 0 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cptx4{
+    padding: 0 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cptx5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.phl{
+    position: absolute;
+    top: 1420px;
+    left: 311px;
+    background-image: url(../img/4_ring1_241187.png);
+    width: 241px;
+    height: 187px;
+}
+.phc{
+    position: absolute;
+    top: 1420px;
+    left: 575px;
+    background-image: url(../img/4_ring2_240188.png);
+    width: 240px;
+    height: 188px;
+}
+.phr{
+    position: absolute;
+    top: 1420px;
+    left: 837px;
+    background-image: url(../img/4_ring3_240187.png);
+    width: 240px;
+    height: 187px;
+}
+/*concept end*/
+/*collabo*/
+.clb{
+    background-color: #000;
+    width: 1200px;
+    margin: 0 100px 0 100px;
+    padding: 100px 0 100px 0;
+}
+.logobox{
+    display: flex;
+}
+.rvlg{
+    width: 537px;
+    padding: 0 0 0 100px;
+
+}
+.sjlg{
+    width: 388px;
+    padding: 50px 0 0 100px;
+}
+.clbtx{
+    padding: 0 0 150px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.clbtx h3{
+    font-size: 30px;
+    padding: 50px 0 30px 0;
+}
+.clbtx h4{
+    font-size: 24px;    
+}
+.clbtx h2{
+    color: #c6a748;
+    font-size: 40px;
+    padding: 45px 0 45px 0;
+}
+.clbtx p{
+    font-size: 16px;
+    line-height: 190%;
+}
+.cff{
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.mbtl{
+    display: flex;
+    justify-content: center;
+}
+.mbtl p{
+    font-size: 30px;
+    margin: 10px 15px 10px 15px;
+}
+.mbtl h2{
+    font-size: 45px;
+}
+.clbring{
+    display: flex;
+    margin: 100px 0 0 185px;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.clbring h4{
+    color: #c6a748;
+    margin: 0 0 50px 0;
+    padding: 150px 0 0 66px;
+    font-size: 30px;
+}
+.clbring p{
+    padding: 0 0 0 34px;
+    line-height: 190%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 16px;
+}
+.mbph{
+    padding: 100px 0 200px 310px;
+}
+.mbph p{
+    padding: 50px 0 0 0;
+    line-height: 190%;
+}
+.ariaring{
+    padding: 0 0 0 42px;
+}
+.clbringdt{
+    display: flex;
+    padding: 0px 0 0 160px;
+}
+.clbringtx{
+    padding: 0 0 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+    line-height: 185%;
+}
+.clbringtx h3{
+    font-size: 24px;
+}
+.clbringtx ul{
+    padding: 17px 0 20px 30px;
+    font-size: 18px;
+}
+.blan{
+    list-style-type: none;
+    padding: 0 0 0 72px;
+}
+.clbringtx p{
+    padding: 0 0 5px 5px;
+}
+/*collabo end*/
+
+/*custom*/
+.poem{
+    margin: 0 100px 0 100px;
+    padding: 0 0 150px 0;
+    background-color: #000;
+    width: 1200px;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+    line-height: 185%;
+}
+.poemdeco{
+    position: relative;
+    top: -80px;
+    left: 158px;
+    width: 884px;
+    height: 927px;
+    line-height: 180%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-position: center;
+    background-size: cover;
+    background-image: url(../img/9_deco884927.png);
+}
+.poem h3{
+    position: absolute;
+    top: 140px;
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+}
+.po1{
+    font-size: 18px;
+    padding: 240px 0 0 0;
+    text-align: center;
+}
+.po2{
+    font-size: 18px;
+    padding: 35px 0 35px 0;
+    text-align: center;
+
+}
+.po3{
+    font-size: 18px;
+    padding: 0 0 35px 0;
+    text-align: center;
+    
+}
+.po4{
+    font-size: 18px;
+    padding: 0 0 35px 0;
+    text-align: center;
+
+}
+.po5{
+    font-size: 18px;
+    padding: 0 0 35px 0;
+    text-align: center;
+
+}
+.po6{
+    font-size: 18px;
+    padding: 0 0 35px 0;
+    text-align: center;
+
+}
+.sbsg{
+    width: 1200px;
+    background-color: #450173;
+    margin: 0 100px 0 100px;
+}
+.gdc{
+    display: flex;
+    justify-content: center;
+}
+.gdc img{
+    padding-top: 15px;
+}
+.gdc h3{
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+    font-size: 36px;
+    padding:  0 80px 0 80px;
+}
+.oddf{
+    display: flex;
+    margin: 50px 0 0 0;
+}
+.odtx{
+    width: 550px;
+    color: #fff;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+    margin: 30px 20px 0px 30px;
+}
+.odtxdf{
+    display: flex;
+    padding: 0 0 50px 50px;
+}
+.odtx h4{
+    font-size: 24px;
+    padding: 10px 0 0 20px;
+}
+.odtx ul{
+    font-size: 18px;
+    list-style-type: none;
+}
+.odtx li{
+    padding: 0 0 20px 0;
+    margin: 0 50px 20px 20px;
+}
+.ctc{
+    width: 505px;
+    height: 160px;
+    margin: 10px;
+    background-color: #e0c2f4;
+    color: #484747;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.ctcdf{
+    padding: 10px;
+    display: flex;
+}
+.ctc img{
+    margin-top: 10px;
+}
+.ctc p{
+    padding: 0 0 0 10px;
+    font-size: 15px;
+    line-height: 130%;
+}
+.ctcm{
+    margin: 8px 0 0 25px ;
+}
+.ctcln{
+    margin-left: 50px;
+}
+.ctcqr{
+    margin-bottom: 20px;
+}
+.ctcdf h3{
+    padding: 5px;
+    margin: 10px 0 5px 10px;
+    font-size: 24px;
+}
+.mng{
+    width: 550px;
+    display: flex;
+}
+.mngim{
+    margin: 10px 0 10px 0;
+}
+.mng ol{
+    margin: 10px 0 0 0px;
+    font-size: 18px;
+    color: #fff;
+    font-family: "游ゴシック体", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+.mng li{
+    margin: 20px 0 65px 30px;
+}
+.ft{
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.hn{
+    display: flex;
+    justify-content: flex-end;
+}
+.ctc2{
+    width: 1200px;
+    background-color: #000;
+    padding: 100px 0 50px 350px;
+    margin: 0 100px 0 100px;
+}
+.credit2{
+    width: 1200px;
+    background-color: black;
+    margin: 0 100px 0 100px;
+    padding: 150px 0 0px 0;
+}
+.title2{
+    display: flex;
+    justify-content: center;
+}
+.sjl{
+    width: 1200px;
+    background-color: #000;
+    margin: 0 100px 0 100px; 
+    padding: 0 0 50px 0;
+    color: #fff;
+    font-family: "游明朝体", "Yu Mincho", "ヒラギノ明朝 Pro", "Hiragino Mincho Pro", "MS P明朝", "MS PMincho", serif;
+}
+.sjltx1{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px
+}
+.rvw{
+    width: 620px;
+    height: 320px;
+    background-color: rgba(98, 1, 164, 0.3);
+    background-image: url(../img/9_skr_07.png);
+    background-repeat: no-repeat;
+    margin: 50px 0 0 100px;
+}   
+.rvw h5{
+    font-size: 24px;
+    padding: 30px 0 0 30px;
+}
+.rvw p{
+    font-size: 18px;
+    padding: 10px 0 0 30px;
+    line-height: 190%;
+}
+.rvw2{
+    width: 620px;
+    height: 320px;
+    background-color: rgba(98, 1, 164, 0.3);
+    background-image: url(../img/9_skr_07.png);
+    background-repeat: no-repeat;
+    margin: 50px 0 0 480px;
+}
+.rvw2 h5{
+    font-size: 24px;
+    padding: 30px 0 0 30px;
+}
+.rvw2 p{
+    font-size: 18px;
+    padding: 10px 0 0 30px;
+    line-height: 190%;
+}   
+.ysoc{
+    background-color: #000;
+    width: 1200px;
+    margin: 0 100px  0 100px;
+    padding: 0 0 80px 0;
+}
+.ysoc1{
+    margin: 0 0 50px 250px;
+    padding: 50px 0 0 0;
+    width: 700px;
+    display: flex;
+    justify-content: space-between;
+}
+.ysoc2{
+    margin: 0 0 0 250px;
+    width: 700px;
+    display: flex;
+    justify-content: space-between;
+}
+/*custom end*/
